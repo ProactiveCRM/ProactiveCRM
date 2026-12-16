@@ -22,4 +22,4 @@ Build Don't Beg: build authority systems that bring the right people to you.
 
 **Connect**
 
-[LinkedIn](https://www.linkedin.com/in/healthcareexecutiverecruiter/) · [builddontbeg.com](https://www.builddontbeg.com)
+[jamespemberton.com](https://www.jamespemberton.com) · [LinkedIn](https://www.linkedin.com/in/healthcareexecutiverecruiter/) · [builddontbeg.com](https://www.builddontbeg.com)
